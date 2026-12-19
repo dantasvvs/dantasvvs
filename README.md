@@ -13,8 +13,8 @@ Python · SQL · HTML · CSS · Git
 Montagem e manutenção de computadores
 
 ## Projetos
-- **[colai](https://github.com/dantasvvs/colai)**: álbum de figurinhas online (em desenvolvimento) · [ver online](https://cola-ai-da03c.web.app/)
-- **[orbit-sage](https://github.com/dantasvvs/orbit-sage)**: ferramenta de terminal em Python que usa previsão do tempo e fase da lua para indicar as melhores noites para observar o céu
+- **[LIFEOS](https://github.com/dantasvvs/lifeos-platform)**: plataforma de gestão tecnológica pessoal (equipamentos, compras, diagnósticos e garantias) com assistente de IA que consulta os dados da conta. Next.js, TypeScript, Supabase e uma apresentação interativa em 3D com Three.js · [ver online](https://lifeos-platform-blond.vercel.app) · [conheça em 3D](https://lifeos-platform-blond.vercel.app/conheca)
+- **[colai](https://github.com/dantasvvs/colai)**: álbum de figurinhas online (em desenvolvimento). React, TypeScript e Firebase · [ver online](https://cola-ai-da03c.web.app/)
 
 ## Contato
 [LinkedIn](https://www.linkedin.com/in/gustavogomesdantas) · [Portfólio](https://dantasvvs.github.io)
