@@ -17,4 +17,4 @@ Montagem e manutenção de computadores
 - **[orbit-sage](https://github.com/dantasvvs/orbit-sage)**: ferramenta de terminal em Python que usa previsão do tempo e fase da lua para indicar as melhores noites para observar o céu
 
 ## Contato
-[LinkedIn](https://www.linkedin.com/in/gustavogomesdantas)
+[LinkedIn](https://www.linkedin.com/in/gustavogomesdantas) · [Portfólio](https://dantasvvs.github.io)
