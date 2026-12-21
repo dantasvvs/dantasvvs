@@ -7,9 +7,9 @@ No estágio de TI, atuei com suporte a usuários, testes de hardware e organiza�
 dos sistemas internos da empresa. Antes disso, trabalhei quase dois anos como
 assistente administrativo.
 
-## Em destaque: LIFEOS
+## Em destaque: Tecnário
 
-**[LIFEOS](https://github.com/dantasvvs/lifeos-platform)** é uma plataforma de gestão
+**[Tecnário](https://github.com/dantasvvs/tecnario)** é uma plataforma de gestão
 tecnológica pessoal: reúne em um só lugar os equipamentos de uma pessoa, o que ela
 comprou, os problemas que teve e as garantias que ainda valem.
 
@@ -22,9 +22,9 @@ comprou, os problemas que teve e as garantias que ainda valem.
 Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Supabase (com RLS) ·
 Three.js / React Three Fiber · Vitest + Playwright · Vercel
 
-[Ver online](https://lifeos-platform-blond.vercel.app) ·
-[Apresentação em 3D](https://lifeos-platform-blond.vercel.app/conheca) ·
-[Código](https://github.com/dantasvvs/lifeos-platform)
+[Ver online](https://tecnario.vercel.app) ·
+[Apresentação em 3D](https://tecnario.vercel.app/conheca) ·
+[Código](https://github.com/dantasvvs/tecnario)
 
 ## Outros projetos
 
