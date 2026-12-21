@@ -12,7 +12,29 @@ assistente administrativo.
   <a href="https://www.linkedin.com/in/gustavogomesdantas"><img src="https://img.shields.io/badge/LinkedIn-gustavogomesdantas-3f6fc6?style=flat-square&labelColor=252521" alt="LinkedIn"></a>
 </p>
 
-## Em destaque: Tecnário
+## Em destaque: Revz
+
+<a href="https://revz-ten.vercel.app"><img src="assets/revz-home.webp" alt="Página inicial da Revz: duas esferas 3D ligadas por um raio de energia, acima do título “Seus amigos agora são seus rivais.”" width="100%"></a>
+
+**[Revz](https://github.com/dantasvvs/revz)** é uma plataforma competitiva para jogar
+com os amigos: a turma cria a sua liga, se desafia em partidas x1 e o ranking decide
+quem é melhor em cada jogo. Projetei e construí sozinho, do banco de dados à cena 3D do lobby.
+
+- Desafios x1 com placar confirmado pelos dois jogadores
+- Ranking por jogo no estilo Elo, com sete faixas e temporadas mensais
+- Comunidades e a Revz IA, que organiza competições e explica cada decisão
+- Lobby 3D em Three.js que reage à próxima jogada do jogador
+- Missões com fichas gratuitas e loja de cosméticos
+- App para Windows em Tauri 2 e Rust (em desenvolvimento)
+
+Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Supabase (RLS, Realtime, pg_cron) ·
+Three.js · GSAP · Vitest · Vercel · Tauri 2 / Rust
+
+[Abrir a Revz](https://revz-ten.vercel.app) ·
+[Ver o ranking](https://revz-ten.vercel.app/ranking) ·
+[Código](https://github.com/dantasvvs/revz)
+
+## Também em destaque: Tecnário
 
 <a href="https://tecnario.vercel.app"><img src="assets/tecnario-home.webp" alt="Página inicial do Tecnário com o mascote Lumi em 3D" width="100%"></a>
 
@@ -73,7 +95,7 @@ Three.js / React Three Fiber · Vitest + Playwright · Vercel
 ## Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,vite,threejs,nodejs,express,prisma,supabase,postgres,sqlite,firebase,git,github,vercel,vitest&perline=11" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind CSS, Vite, Three.js, Node.js, Express, Prisma, Supabase, PostgreSQL, SQLite, Firebase, Git, GitHub, Vercel, Vitest">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,vite,threejs,nodejs,express,prisma,supabase,postgres,sqlite,firebase,git,github,vercel,vitest,rust,tauri&perline=12" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind CSS, Vite, Three.js, Node.js, Express, Prisma, Supabase, PostgreSQL, SQLite, Firebase, Git, GitHub, Vercel, Vitest, Rust, Tauri">
 </p>
 
 Também faço **montagem e manutenção de computadores** e testes com **Playwright**.
