@@ -1,4 +1,4 @@
-# Gustavo Gomes Dantas
+<img src="assets/banner.png" alt="Gustavo Gomes Dantas, desenvolvedor júnior e suporte de TI, estudante de Engenharia de Software na Uniceplac em Brasília" width="100%">
 
 Estudante de Engenharia de Software na Uniceplac (5º período), em Brasília.
 Procuro minha primeira vaga em TI, em **suporte** ou **desenvolvimento júnior**.
@@ -7,7 +7,14 @@ No estágio de TI, atuei com suporte a usuários, testes de hardware e organiza�
 dos sistemas internos da empresa. Antes disso, trabalhei quase dois anos como
 assistente administrativo.
 
+<p>
+  <a href="https://dantasvvs.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-dantasvvs.github.io-e8ae2e?style=flat-square&labelColor=252521" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/gustavogomesdantas"><img src="https://img.shields.io/badge/LinkedIn-gustavogomesdantas-3f6fc6?style=flat-square&labelColor=252521" alt="LinkedIn"></a>
+</p>
+
 ## Em destaque: Tecnário
+
+<a href="https://tecnario.vercel.app"><img src="assets/tecnario-home.webp" alt="Página inicial do Tecnário com o mascote Lumi em 3D" width="100%"></a>
 
 **[Tecnário](https://github.com/dantasvvs/tecnario)** é uma plataforma de gestão
 tecnológica pessoal: reúne em um só lugar os equipamentos de uma pessoa, o que ela
@@ -28,30 +35,49 @@ Three.js / React Three Fiber · Vitest + Playwright · Vercel
 
 ## Outros projetos
 
-| Projeto | O que é | Tecnologias |
-| --- | --- | --- |
-| [colai](https://github.com/dantasvvs/colai) | Álbum de figurinhas online (em desenvolvimento) · [ver online](https://cola-ai-da03c.web.app/) | React, TypeScript, Firebase |
-| [gerenciador-de-tarefas](https://github.com/dantasvvs/gerenciador-de-tarefas) | Lista de tarefas com cadastro, login por JWT e CRUD de tarefas por usuário | Node.js, Express, Prisma, SQLite, React, Vite |
-| [RadarPop](https://github.com/dantasvvs/RadarPop) | Recomendações de filmes, animes, séries e jogos com notas, comentários e likes | Node.js, Express, JavaScript, HTML, CSS |
-| [orbit-sage](https://github.com/dantasvvs/orbit-sage) | CLI que usa a previsão do tempo e a fase da lua para indicar as melhores noites para observar o céu | Python, API Open-Meteo |
-| [expense-analyst](https://github.com/dantasvvs/expense-analyst) | CLI de controle de gastos que aponta despesas fora do padrão e sugere onde economizar | Python, SQLite |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/dantasvvs/colai"><img src="assets/colai.webp" alt="Página inicial do colai" width="100%"></a>
+<br><b>colai</b>: álbum de figurinhas online da turma, com login pelo Google. Em desenvolvimento · <a href="https://cola-ai-da03c.web.app/">ver online</a>
+<br><sub>React · TypeScript · Firebase</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/dantasvvs/gerenciador-de-tarefas"><img src="assets/gerenciador.webp" alt="Painel do gerenciador de tarefas com tarefas de exemplo" width="100%"></a>
+<br><b>gerenciador-de-tarefas</b>: lista de tarefas com cadastro, login por JWT e tarefas por usuário.
+<br><sub>Node.js · Express · Prisma · SQLite · React</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/dantasvvs/RadarPop"><img src="assets/radarpop.webp" alt="Página inicial do RadarPop" width="100%"></a>
+<br><b>RadarPop</b>: recomendações de filmes, animes, séries e jogos, com notas, comentários e likes.
+<br><sub>Node.js · Express · JavaScript</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/dantasvvs/orbit-sage"><img src="assets/orbit-sage.webp" alt="Saída do orbit-sage no terminal para Brasília" width="100%"></a>
+<br><b>orbit-sage</b>: cruza a previsão do tempo com a fase da lua e indica as melhores noites para observar o céu.
+<br><sub>Python · API Open-Meteo · CLI</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/dantasvvs/expense-analyst"><img src="assets/expense-analyst.webp" alt="Resumo mensal do expense-analyst no terminal" width="100%"></a>
+<br><b>expense-analyst</b>: controle de gastos que aponta despesas fora do padrão e sugere onde economizar.
+<br><sub>Python · SQLite · CLI</sub>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 
 ## Tecnologias
 
-**Linguagens:** Python · JavaScript · TypeScript · SQL · HTML · CSS
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,vite,threejs,nodejs,express,prisma,supabase,postgres,sqlite,firebase,git,github,vercel,vitest&perline=11" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind CSS, Vite, Three.js, Node.js, Express, Prisma, Supabase, PostgreSQL, SQLite, Firebase, Git, GitHub, Vercel, Vitest">
+</p>
 
-**Front-end:** React · Next.js · Tailwind CSS · Vite · Three.js
-
-**Back-end e dados:** Node.js · Express · Prisma · Supabase (PostgreSQL) · SQLite · Firebase
-
-**Ferramentas:** Git · GitHub · Vercel · Vitest · Playwright
-
-**Hardware:** montagem e manutenção de computadores
+Também faço **montagem e manutenção de computadores** e testes com **Playwright**.
 
 ## Idiomas
 
 Português (nativo) · Espanhol (intermediário) · Inglês (básico)
-
-## Contato
-
-[LinkedIn](https://www.linkedin.com/in/gustavogomesdantas) · [Portfólio](https://dantasvvs.github.io)
