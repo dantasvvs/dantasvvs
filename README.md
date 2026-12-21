@@ -25,12 +25,13 @@ quem é melhor em cada jogo. Projetei e construí sozinho, do banco de dados à 
 - Comunidades e a Revz IA, que organiza competições e explica cada decisão
 - Lobby 3D em Three.js que reage à próxima jogada do jogador
 - Missões com fichas gratuitas e loja de cosméticos
-- App para Windows em Tauri 2 e Rust (em desenvolvimento)
+- App para Windows em Tauri 2 e Rust, com instalador de pouco mais de 1 MB
 
 Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Supabase (RLS, Realtime, pg_cron) ·
 Three.js · GSAP · Vitest · Vercel · Tauri 2 / Rust
 
 [Abrir a Revz](https://revz-ten.vercel.app) ·
+[Baixar para Windows](https://github.com/dantasvvs/revz/releases/latest) ·
 [Ver o ranking](https://revz-ten.vercel.app/ranking) ·
 [Código](https://github.com/dantasvvs/revz)
 
