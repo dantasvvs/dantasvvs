@@ -25,7 +25,7 @@ quem é melhor em cada jogo. Projetei e construí sozinho, do banco de dados à 
 - Comunidades e a Revz IA, que organiza competições e explica cada decisão
 - Lobby 3D em Three.js que reage à próxima jogada do jogador
 - Missões com fichas gratuitas e loja de cosméticos
-- App para Windows em Tauri 2 e Rust: avisos de desafio no canto da tela e instalador de 1,5 MB
+- App para Windows em Tauri 2 e Rust: avisos de desafio no canto da tela e atualização automática assinada
 
 Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Supabase (RLS, Realtime, pg_cron) ·
 Three.js · GSAP · Vitest · Vercel · Tauri 2 / Rust
