@@ -12,17 +12,17 @@ assistente administrativo.
   <a href="https://www.linkedin.com/in/gustavogomesdantas"><img src="https://img.shields.io/badge/LinkedIn-gustavogomesdantas-3f6fc6?style=flat-square&labelColor=252521" alt="LinkedIn"></a>
 </p>
 
-## Em destaque: Revz
+## Em destaque: Rivau
 
-<a href="https://revz-ten.vercel.app"><img src="assets/revz-home.webp" alt="Página inicial da Revz: duas esferas 3D ligadas por um raio de energia, acima do título “Seus amigos agora são seus rivais.”" width="100%"></a>
+<a href="https://rivau.vercel.app"><img src="assets/rivau-home.webp" alt="Página inicial do Rivau: duas esferas 3D ligadas por um raio de energia, acima do título “Seus amigos agora são seus rivais.”" width="100%"></a>
 
-**[Revz](https://github.com/dantasvvs/revz)** é uma plataforma competitiva para jogar
+**[Rivau](https://github.com/dantasvvs/revz)** é uma plataforma competitiva para jogar
 com os amigos: a turma cria a sua liga, se desafia em partidas x1 e o ranking decide
 quem é melhor em cada jogo. Projetei e construí sozinho, do banco de dados à cena 3D do lobby.
 
 - Desafios x1 com placar confirmado pelos dois jogadores
 - Ranking por jogo no estilo Elo, com sete faixas e temporadas mensais
-- Comunidades e a Revz IA, que organiza competições e explica cada decisão
+- Comunidades e a Rivau IA, que organiza competições e explica cada decisão
 - Lobby 3D em Three.js que reage à próxima jogada do jogador
 - Missões com fichas gratuitas e loja de cosméticos
 - App para Windows em Tauri 2 e Rust: avisos de desafio no canto da tela e atualização automática assinada
@@ -30,9 +30,9 @@ quem é melhor em cada jogo. Projetei e construí sozinho, do banco de dados à 
 Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Supabase (RLS, Realtime, pg_cron) ·
 Three.js · GSAP · Vitest · Vercel · Tauri 2 / Rust
 
-[Abrir a Revz](https://revz-ten.vercel.app) ·
-[Baixar para Windows](https://revz-ten.vercel.app/baixar) ·
-[Ver o ranking](https://revz-ten.vercel.app/ranking) ·
+[Abrir o Rivau](https://rivau.vercel.app) ·
+[Baixar para Windows](https://rivau.vercel.app/baixar) ·
+[Ver o ranking](https://rivau.vercel.app/ranking) ·
 [Código](https://github.com/dantasvvs/revz)
 
 ## Também em destaque: Tecnário
