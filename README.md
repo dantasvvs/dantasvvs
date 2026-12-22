@@ -33,7 +33,7 @@ Three.js · GSAP · Vitest · Vercel · Tauri 2 / Rust
 [Abrir o Rivau](https://rivau.vercel.app) ·
 [Baixar para Windows](https://rivau.vercel.app/baixar) ·
 [Ver o ranking](https://rivau.vercel.app/ranking) ·
-[Código](https://github.com/dantasvvs/rivau)
+[Rivau no GitHub](https://github.com/dantasvvs/rivau)
 
 ## Também em destaque: Tecnário
 
