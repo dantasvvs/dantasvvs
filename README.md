@@ -16,7 +16,7 @@ assistente administrativo.
 
 <a href="https://rivau.vercel.app"><img src="assets/rivau-home.webp" alt="Página inicial do Rivau: duas esferas 3D ligadas por um raio de energia, acima do título “Seus amigos agora são seus rivais.”" width="100%"></a>
 
-**[Rivau](https://github.com/dantasvvs/revz)** é uma plataforma competitiva para jogar
+**[Rivau](https://github.com/dantasvvs/rivau)** é uma plataforma competitiva para jogar
 com os amigos: a turma cria a sua liga, se desafia em partidas x1 e o ranking decide
 quem é melhor em cada jogo. Projetei e construí sozinho, do banco de dados à cena 3D do lobby.
 
@@ -33,7 +33,7 @@ Three.js · GSAP · Vitest · Vercel · Tauri 2 / Rust
 [Abrir o Rivau](https://rivau.vercel.app) ·
 [Baixar para Windows](https://rivau.vercel.app/baixar) ·
 [Ver o ranking](https://rivau.vercel.app/ranking) ·
-[Código](https://github.com/dantasvvs/revz)
+[Código](https://github.com/dantasvvs/rivau)
 
 ## Também em destaque: Tecnário
 
