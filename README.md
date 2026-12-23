@@ -1,7 +1,7 @@
 <img src="assets/banner.png" alt="Gustavo Gomes Dantas, desenvolvedor júnior e suporte de TI, estudante de Engenharia de Software na Uniceplac em Brasília" width="100%">
 
 Estudante de Engenharia de Software na Uniceplac (5º período), em Brasília.
-Procuro minha primeira vaga em TI, em **suporte** ou **desenvolvimento júnior**.
+Procuro **estágio** ou minha primeira vaga efetiva em TI, em **suporte** ou **desenvolvimento júnior**.
 
 No estágio de TI, atuei com suporte a usuários, testes de hardware e organização
 dos sistemas internos da empresa. Depois, trabalhei quase dois anos como
