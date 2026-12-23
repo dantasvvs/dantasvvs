@@ -1,6 +1,6 @@
-<img src="assets/banner.png" alt="Gustavo Gomes Dantas, desenvolvedor júnior e suporte de TI, estudante de Engenharia de Software na Uniceplac em Brasília" width="100%">
+<img src="assets/banner.png" alt="Gustavo Gomes Dantas, desenvolvedor júnior e suporte de TI" width="100%">
 
-Estudante de Engenharia de Software na Uniceplac (5º período), em Brasília.
+Construo jogos, aplicações web e ferramentas de terminal.
 Procuro **estágio** ou minha primeira vaga efetiva em TI, em **suporte** ou **desenvolvimento júnior**.
 
 <p>
@@ -116,7 +116,3 @@ Three.js / React Three Fiber · Vitest + Playwright · Vercel
 </p>
 
 Também faço testes com **Playwright**.
-
-## Idiomas
-
-Português (nativo) · Espanhol (intermediário) · Inglês (básico)
