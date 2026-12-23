@@ -4,15 +4,35 @@ Estudante de Engenharia de Software na Uniceplac (5º período), em Brasília.
 Procuro minha primeira vaga em TI, em **suporte** ou **desenvolvimento júnior**.
 
 No estágio de TI, atuei com suporte a usuários, testes de hardware e organização
-dos sistemas internos da empresa. Antes disso, trabalhei quase dois anos como
+dos sistemas internos da empresa. Depois, trabalhei quase dois anos como
 assistente administrativo.
 
 <p>
-  <a href="https://dantasvvs.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-dantasvvs.github.io-e8ae2e?style=flat-square&labelColor=252521" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/gustavogomesdantas"><img src="https://img.shields.io/badge/LinkedIn-gustavogomesdantas-3f6fc6?style=flat-square&labelColor=252521" alt="LinkedIn"></a>
+  <a href="https://dantasvvs.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-dantasvvs.github.io-ffc021?style=flat-square&labelColor=0e1633" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/gustavogomesdantas"><img src="https://img.shields.io/badge/LinkedIn-gustavogomesdantas-1d45c0?style=flat-square&labelColor=0e1633" alt="LinkedIn"></a>
 </p>
 
-## Em destaque: Rivau
+## Em destaque: Parallax
+
+<a href="https://github.com/dantasvvs/parallax-jogo"><img src="assets/parallax-cidade.webp" alt="Praça de Meridiano, a cidade do Parallax, com uma esfera armilar dourada entre casas de telhado vermelho" width="100%"></a>
+
+**[Parallax](https://github.com/dantasvvs/parallax-jogo)** é um RPG de ação multiplayer em 3D
+que abre direto no navegador. Cada personagem nasce uma única vez, com uma magia sorteada
+para sempre: Fogo, Água, Vento ou Anti-Magia.
+
+- 24 feitiços, com mira, esquiva e magias que reagem entre si
+- Cidade para até 40 jogadores, campos abertos, cripta com chefe e arena de duelos
+- 33 missões de história
+- Servidor que calcula dano, movimento e recompensas, a 30 atualizações por segundo
+- Personagens, mapas, efeitos e sons gerados por código
+- 105 testes automatizados
+
+TypeScript, Three.js, React, Node.js, WebSocket, PostgreSQL e Vitest
+
+[Jogar o Parallax](https://parallax-lkhz.onrender.com) (a primeira abertura pode levar cerca de um minuto) ·
+[Página do jogo](https://github.com/dantasvvs/parallax-jogo)
+
+## Rivau
 
 <a href="https://rivau.vercel.app"><img src="assets/rivau-home.webp" alt="Página inicial do Rivau: duas esferas 3D ligadas por um raio de energia, acima do título “Seus amigos agora são seus rivais.”" width="100%"></a>
 
@@ -35,7 +55,7 @@ Three.js · GSAP · Vitest · Vercel · Tauri 2 / Rust
 [Ver o ranking](https://rivau.vercel.app/ranking) ·
 [Rivau no GitHub](https://github.com/dantasvvs/rivau)
 
-## Também em destaque: Tecnário
+## Tecnário
 
 <a href="https://tecnario.vercel.app"><img src="assets/tecnario-home.webp" alt="Página inicial do Tecnário com o mascote Lumi em 3D" width="100%"></a>
 
