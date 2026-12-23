@@ -117,13 +117,6 @@ Three.js / React Three Fiber · Vitest + Playwright · Vercel
 
 Também faço testes com **Playwright**.
 
-## Suporte na prática
-
-- Computador desligando sozinho, várias vezes por superaquecimento ou memória RAM
-- SSD corrompido
-- Montagem e manutenção de computadores
-- Problemas básicos do dia a dia
-
 ## Idiomas
 
 Português (nativo) · Espanhol (intermediário) · Inglês (básico)
