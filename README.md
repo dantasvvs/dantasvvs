@@ -3,10 +3,6 @@
 Estudante de Engenharia de Software na Uniceplac (5º período), em Brasília.
 Procuro **estágio** ou minha primeira vaga efetiva em TI, em **suporte** ou **desenvolvimento júnior**.
 
-No estágio de TI, atuei com suporte a usuários, testes de hardware e organização
-dos sistemas internos da empresa. Depois, trabalhei quase dois anos como
-assistente administrativo.
-
 <p>
   <a href="https://dantasvvs.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-dantasvvs.github.io-ffc021?style=flat-square&labelColor=0e1633" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/gustavogomesdantas"><img src="https://img.shields.io/badge/LinkedIn-gustavogomesdantas-1d45c0?style=flat-square&labelColor=0e1633" alt="LinkedIn"></a>
