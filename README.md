@@ -11,9 +11,9 @@
 
 **[Parallax](https://github.com/dantasvvs/parallax-jogo)** é um RPG de ação multiplayer em 3D
 que abre direto no navegador. Cada personagem nasce uma única vez, com uma magia sorteada
-para sempre: Fogo, Água, Vento ou Anti-Magia.
+para sempre, entre dezoito.
 
-- 24 feitiços, com mira, esquiva e magias que reagem entre si
+- 18 magias e 108 feitiços, com mira, esquiva e magias que reagem entre si
 - Cidade para até 40 jogadores, campos abertos, cripta com chefe e arena de duelos
 - 33 missões de história
 - Servidor que calcula dano, movimento e recompensas, a 30 atualizações por segundo
