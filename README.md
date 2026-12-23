@@ -119,7 +119,14 @@ Three.js / React Three Fiber · Vitest + Playwright · Vercel
   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,vite,threejs,nodejs,express,prisma,supabase,postgres,sqlite,firebase,git,github,vercel,vitest,rust,tauri&perline=12" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind CSS, Vite, Three.js, Node.js, Express, Prisma, Supabase, PostgreSQL, SQLite, Firebase, Git, GitHub, Vercel, Vitest, Rust, Tauri">
 </p>
 
-Também faço **montagem e manutenção de computadores** e testes com **Playwright**.
+Também faço testes com **Playwright**.
+
+## Suporte na prática
+
+- Computador desligando sozinho, várias vezes por superaquecimento ou memória RAM
+- SSD corrompido
+- Montagem e manutenção de computadores
+- Problemas básicos do dia a dia
 
 ## Idiomas
 
