@@ -1,7 +1,6 @@
 <img src="assets/banner.png" alt="Gustavo Gomes Dantas, desenvolvedor júnior e suporte de TI" width="100%">
 
 Construo jogos, aplicações web e ferramentas de terminal.
-Procuro **estágio** ou minha primeira vaga efetiva em TI, em **suporte** ou **desenvolvimento júnior**.
 
 <p>
   <a href="https://dantasvvs.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-dantasvvs.github.io-ffc021?style=flat-square&labelColor=0e1633" alt="Portfólio"></a>
